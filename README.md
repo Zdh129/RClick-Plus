@@ -7,7 +7,7 @@
 > Windows、Linux、iOS、iPadOS、Android 和其他系统不兼容。此安装包也不支持 Intel Mac。  
 > **macOS only.** Requires an Apple silicon Mac running macOS 15.6 or later. Windows and other operating systems are not supported.
 
-[下载 macOS 安装包](https://github.com/Zdh129/RClick-Plus/releases/download/v1.0.0-icon.1/RClick-Plus-1.0.0-macOS-arm64.dmg)　·　[完整源码](https://github.com/Zdh129/RClick-Plus/releases/download/v1.0.0-icon.1/RClick-Plus-1.0.0-source.zip)　·　[版本说明与校验值](https://github.com/Zdh129/RClick-Plus/releases/tag/v1.0.0-icon.1)　·　[报告问题](https://github.com/Zdh129/RClick-Plus/issues)
+[下载 macOS 安装包](https://github.com/Zdh129/RClick-Plus/releases/download/v1.0.0/RClick-Plus-1.0.0-macOS-arm64.dmg)　·　[完整源码](https://github.com/Zdh129/RClick-Plus/releases/download/v1.0.0/RClick-Plus-1.0.0-source.zip)　·　[功能对比](https://github.com/Zdh129/RClick-Plus/releases/tag/v1.0.0)　·　[报告问题](https://github.com/Zdh129/RClick-Plus/issues)
 
 RClick Plus 把新建文件、剪切粘贴、图片转换、压缩解压和截图标注放进 Mac 访达的右键菜单。主应用和访达扩展一起安装，核心功能无需订阅。
 
@@ -15,7 +15,7 @@ RClick Plus 把新建文件、剪切粘贴、图片转换、压缩解压和截�
 
 ## 安装
 
-1. 下载上方的 **DMG**。如需核对文件，在终端运行 `shasum -a 256 ~/Downloads/RClick-Plus-1.0.0-macOS-arm64.dmg`，与发布页的校验值比对。
+1. 下载上方的 **DMG** 安装包。
 2. 如果正在使用早期增强版，请先退出，并停用旧的访达扩展。打开磁盘映像，将 **RClick Plus.app** 拖入 **Applications**，然后推出映像。
 3. 从“应用程序”打开 RClick Plus。在“系统设置”里搜索“访达扩展”，启用 **RClick Plus**。
 4. 在访达里打开一个普通文件夹，右键点空白处查看“新建文件”。右键选中的文件或图片会看到不同的工具。首次操作时只授权所需目录，权限可在“通用 → 文件夹权限 → 管理”撤销。
@@ -52,7 +52,7 @@ RClick Plus 把新建文件、剪切粘贴、图片转换、压缩解压和截�
 ```sh
 git clone https://github.com/Zdh129/RClick-Plus.git
 cd RClick-Plus
-git checkout v1.0.0-icon.1
+git checkout v1.0.0
 zsh build.sh
 zsh package.sh
 ```

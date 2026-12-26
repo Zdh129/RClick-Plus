@@ -2,7 +2,7 @@
 
 本项目由 Zdh129 维护。2026 年 12 月 26 日，基于李旭（[wflixu](https://github.com/wflixu)）及贡献者的 [RClick v2.4.0](https://github.com/wflixu/RClick/tree/3bf0a5b2bcdd4bd0a202c08a3f34ef7aab70af1b) 完成独立修改。保留原始源码中的作者和版权声明。RClick Plus 是独立维护的衍生项目，与上游没有官方发布或背书关系。
 
-RClick 及本项目的修改沿用 GNU GPL 第 3 版，完整文本见 [LICENSE](LICENSE)。使用者可按许可条款使用、研究、修改、再分发本软件。软件按现状提供，没有任何担保。对应源码及构建脚本可从 [RClick Plus v1.0.0](https://github.com/Zdh129/RClick-Plus/tree/v1.0.0-icon.1) 获取。
+RClick 及本项目的修改沿用 GNU GPL 第 3 版，完整文本见 [LICENSE](LICENSE)。使用者可按许可条款使用、研究、修改、再分发本软件。软件按现状提供，没有任何担保。对应源码及构建脚本可从 [RClick Plus v1.0.0](https://github.com/Zdh129/RClick-Plus/tree/v1.0.0) 获取。
 
 ## 修改内容
 
