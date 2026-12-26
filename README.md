@@ -7,7 +7,7 @@
 > Windows、Linux、iOS、iPadOS、Android 和其他系统不兼容。此安装包也不支持 Intel Mac。  
 > **macOS only.** Requires an Apple silicon Mac running macOS 15.6 or later. Windows and other operating systems are not supported.
 
-[下载 macOS 安装包](https://github.com/Zdh129/RClick-Plus/releases/download/v1.0.0/RClick-Plus-1.0.0-macOS-arm64.dmg)　·　[完整源码](https://github.com/Zdh129/RClick-Plus/releases/download/v1.0.0/RClick-Plus-1.0.0-source.zip)　·　[版本说明与校验值](https://github.com/Zdh129/RClick-Plus/releases/tag/v1.0.0)　·　[报告问题](https://github.com/Zdh129/RClick-Plus/issues)
+[下载 macOS 安装包](https://github.com/Zdh129/RClick-Plus/releases/download/v1.0.0-icon.1/RClick-Plus-1.0.0-macOS-arm64.dmg)　·　[完整源码](https://github.com/Zdh129/RClick-Plus/releases/download/v1.0.0-icon.1/RClick-Plus-1.0.0-source.zip)　·　[版本说明与校验值](https://github.com/Zdh129/RClick-Plus/releases/tag/v1.0.0-icon.1)　·　[报告问题](https://github.com/Zdh129/RClick-Plus/issues)
 
 RClick Plus 把新建文件、剪切粘贴、图片转换、压缩解压和截图标注放进 Mac 访达的右键菜单。主应用和访达扩展一起安装，核心功能无需订阅。
 
@@ -52,7 +52,7 @@ RClick Plus 把新建文件、剪切粘贴、图片转换、压缩解压和截�
 ```sh
 git clone https://github.com/Zdh129/RClick-Plus.git
 cd RClick-Plus
-git checkout v1.0.0
+git checkout v1.0.0-icon.1
 zsh build.sh
 zsh package.sh
 ```

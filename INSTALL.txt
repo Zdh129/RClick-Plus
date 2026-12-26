@@ -20,6 +20,6 @@ Requires macOS 15.6+ on Apple silicon. Incompatible with Windows and all other o
 “直接删除”会绕过废纸篓。在线翻译经确认后会将选中文字交给所选网站。
 
 项目及使用说明    https://github.com/Zdh129/RClick-Plus
-版本及对应源码    https://github.com/Zdh129/RClick-Plus/releases/tag/v1.0.0
+版本及对应源码    https://github.com/Zdh129/RClick-Plus/releases/tag/v1.0.0-icon.1
 原作    李旭（wflixu）及 RClick 贡献者，基于 RClick v2.4.0
 增强版    Zdh129，2026-12-26，GNU GPL v3
