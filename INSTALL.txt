@@ -1,0 +1,25 @@
+RClick Plus 1.0.0    |    仅适用于 macOS    |    macOS only
+
+仅可在搭载 Apple 芯片（arm64）且运行 macOS 15.6 或更高版本的 Mac 上安装和使用。
+不支持 Intel Mac。Windows、Linux、iOS、iPadOS、Android 和其他系统均不兼容。
+Requires macOS 15.6+ on Apple silicon. Incompatible with Windows and all other operating systems.
+
+安装
+
+1. 如果正在使用早期增强版，请先退出它，并停用旧的访达扩展。
+2. 将 RClick Plus.app 拖入 Applications（应用程序）。推出磁盘映像。
+3. 在“应用程序”中打开 RClick Plus。系统若要求验证，请先检查下载来源。
+4. 在“系统设置”中搜索“访达扩展”，启用 RClick Plus。
+5. 打开访达，在文件夹空白处或文件上点右键。首次操作时仅授权所需文件夹。
+
+本版采用 ad hoc 本机签名，未获 Apple 公证。系统可能阻止直接启动。
+可从下方仓库取得完整源码，在安装了完整 Xcode 的 Mac 上执行 zsh build.sh 自行构建。
+请勿关闭系统安全防护。没有自动更新，请在项目发布页下载新版本。
+
+应用支持自定义模板，未包含个人文档和第三方应用。新建办公文件前请在设置中指定有效空白模板。
+“直接删除”会绕过废纸篓。在线翻译经确认后会将选中文字交给所选网站。
+
+项目及使用说明    https://github.com/Zdh129/RClick-Plus
+版本及对应源码    https://github.com/Zdh129/RClick-Plus/releases/tag/v1.0.0
+原作    李旭（wflixu）及 RClick 贡献者，基于 RClick v2.4.0
+增强版    Zdh129，2026-12-26，GNU GPL v3
